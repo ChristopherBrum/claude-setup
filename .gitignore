@@ -75,3 +75,6 @@
 policy-limits*.json
 remote-settings.json
 statsig/
+
+# Machine-local private skill excludes
+/skills/.gitignore
