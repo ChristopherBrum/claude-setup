@@ -34,7 +34,7 @@
       {
         "hooks" : [
           {
-            "command" : "\/Users\/christopher\/.config\/iterm2\/cc-status",
+            "command" : "~\/.config\/iterm2\/cc-status",
             "type" : "command"
           }
         ]
@@ -44,7 +44,7 @@
       {
         "hooks" : [
           {
-            "command" : "\/Users\/christopher\/.config\/iterm2\/cc-status",
+            "command" : "~\/.config\/iterm2\/cc-status",
             "type" : "command"
           }
         ]
@@ -64,7 +64,7 @@
       {
         "hooks" : [
           {
-            "command" : "\/Users\/christopher\/.config\/iterm2\/cc-status",
+            "command" : "~\/.config\/iterm2\/cc-status",
             "type" : "command"
           }
         ]
@@ -121,7 +121,7 @@
       {
         "hooks" : [
           {
-            "command" : "\/Users\/christopher\/.config\/iterm2\/cc-status",
+            "command" : "~\/.config\/iterm2\/cc-status",
             "type" : "command"
           }
         ]
@@ -131,7 +131,7 @@
       {
         "hooks" : [
           {
-            "command" : "\/Users\/christopher\/.config\/iterm2\/cc-status",
+            "command" : "~\/.config\/iterm2\/cc-status",
             "type" : "command"
           }
         ]
@@ -141,7 +141,7 @@
       {
         "hooks" : [
           {
-            "command" : "\/Users\/christopher\/.config\/iterm2\/cc-status",
+            "command" : "~\/.config\/iterm2\/cc-status",
             "type" : "command"
           }
         ]
@@ -159,7 +159,7 @@
       {
         "hooks" : [
           {
-            "command" : "\/Users\/christopher\/.config\/iterm2\/cc-status",
+            "command" : "~\/.config\/iterm2\/cc-status",
             "type" : "command"
           }
         ]
@@ -169,7 +169,7 @@
       {
         "hooks" : [
           {
-            "command" : "\/Users\/christopher\/.config\/iterm2\/cc-status",
+            "command" : "~\/.config\/iterm2\/cc-status",
             "type" : "command"
           }
         ]
@@ -179,7 +179,7 @@
       {
         "hooks" : [
           {
-            "command" : "\/Users\/christopher\/.config\/iterm2\/cc-status",
+            "command" : "~\/.config\/iterm2\/cc-status",
             "type" : "command"
           }
         ]
@@ -197,7 +197,7 @@
       {
         "hooks" : [
           {
-            "command" : "\/Users\/christopher\/.config\/iterm2\/cc-status",
+            "command" : "~\/.config\/iterm2\/cc-status",
             "type" : "command"
           }
         ]

@@ -10,6 +10,7 @@
 
 # --- the setup itself -----------------------------------------------------------------
 !.gitignore
+!README.md
 !CLAUDE.md
 !HOW-TO.md
 !settings.json
